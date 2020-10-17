@@ -2,6 +2,8 @@ Database Diagram
 ===
 
 Link to the DB Diagram : [dbdiagram.io](https://dbdiagram.io/d/5f8a914f3a78976d7b77ff46)
+
+![DB Diagram image](ThingyQuizDiagram.png)
 ```sql
 Table users {
   id int [pk, increment] // auto-increment
